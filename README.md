@@ -1,7 +1,6 @@
 # IEP Assistant (Hello Hoku)
 
-> Turns a structured intake JSON into a **first-draft IEP** (Markdown) with SMART-style goals and a **red-flag safety checklist**.  
-> Deterministic baseline (no LLM required) — easy to plug an LLM in later if you want.
+  
 
 ![Hello Hoku IEP Assistant sample output](docs/hello-hoku-iep-draft.png)
 
