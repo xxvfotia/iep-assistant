@@ -1,0 +1,32 @@
+{
+  "child_profile": {
+    "name": "Sample Child",
+    "age": "6y 3m",
+    "diagnoses": [
+      "ASD"
+    ],
+    "communication": "Non-verbal; uses gestures/PECS L2"
+  },
+  "priorities": [
+    {
+      "area": "Functional Communication (requests)",
+      "current_level": "needs prompts",
+      "target": "spontaneous 2-icon requests (PECS)"
+    },
+    {
+      "area": "Compliance to Simple Instructions",
+      "current_level": "~40% with gestural prompts",
+      "target": ">=80% with faded prompts"
+    },
+    {
+      "area": "Waiting Tolerance",
+      "current_level": "5\u201310s, frequent protests",
+      "target": "30s with visuals"
+    }
+  ],
+  "safety_flags": {
+    "aggression": true,
+    "elopement": false,
+    "self_injury": false
+  }
+}
