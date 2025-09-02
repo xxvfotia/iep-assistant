@@ -2,7 +2,7 @@
 
   
 
-![Hello Hoku IEP Assistant sample output](docs/hello-hoku-iep-draft.png)
+![Hello Hoku IEP Assistant sample output]([docs/hello-hoku-iep-draft.png](https://github.com/xxvfotia/iep-assistant/blob/main/docs/Hello_Hoku_IEP_Draft_Sample.png?raw=true))
 
 ---
 
