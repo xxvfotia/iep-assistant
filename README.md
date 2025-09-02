@@ -1,20 +1,23 @@
-> **Hello Hoku – IEP Assistant (Draft)**
+# IEP Assistant (Hello Hoku)
+
+> Turns a structured intake JSON into a **first-draft IEP** (Markdown) with SMART-style goals and a **red-flag safety checklist**.  
+> Deterministic baseline (no LLM required) — easy to plug an LLM in later if you want.
 
 ![Hello Hoku IEP Assistant sample output](docs/hello-hoku-iep-draft.png)
 
-### Quick start
+---
+
+## Why this exists
+At Hello Hoku we write a lot of similar IEP sections. This tool generates a **clear, editable first draft** so clinicians can spend time on judgment and tailoring, not boilerplate.
+
+## What it does
+- Reads a **child profile**, **priorities** (area/current/target), and **safety flags**.
+- Produces **SMART-style goals**, a **strategy bank**, and a **red-flag checklist**.
+- Saves a **Markdown** file that you can copy into your reports or convert to PDF/Word.
+
+---
+
+## Quick start
+
 ```bash
 python app.py --input examples/intake_example.json --out examples/draft_output.md
-{
-  "child_profile": {
-    "name": "Sample Child",
-    "age": "6y 3m",
-    "diagnoses": ["ASD"],
-    "communication": "Non-verbal; uses gestures/PECS"
-  },
-  "priorities": [
-    {"area":"Functional Communication (requests)", "current_level":"needs prompts", "target":"spontaneous 2-icon requests"},
-    {"area":"Compliance to Simple Instructions", "current_level":"~40% with gestural prompts", "target":">=80% with faded prompts"}
-  ],
-  "safety_flags": {"aggression": true, "elopement": false, "self_injury": false}
-}
