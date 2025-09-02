@@ -1,18 +1,10 @@
-# IEP Assistant (Templating Baseline)
 
-> Turns a simple intake JSON into a **first-draft IEP** (Markdown) with SMART-style goals and a **red-flag safety checklist**. No LLM required; you can swap in an LLM later if you want.
 
-**Last updated:** 2025-09-02
+> **Hello Hoku – IEP Assistant (Draft)**
+>
 
-## Quick start
-```bash
-python app.py --input examples/intake_example.json --out examples/draft_output.md
-```
-
-Open `examples/draft_output.md` to see the result. Edit `examples/intake_example.json` to match your intake form, then re-run.
-
-## Input schema (minimal)
-```json
+>
+> ![Hello Hoku IEP Assistant sample output](docs/hello-hoku-iep-draft.png)
 {
   "child_profile": {
     "name": "Sample Child",
