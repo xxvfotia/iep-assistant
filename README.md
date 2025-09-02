@@ -7,7 +7,7 @@
 ---
 
 ## Why this exists
-At Hello Hoku we write a lot of similar IEP sections. This tool generates a **clear, editable first draft** so clinicians can spend time on judgment and tailoring, not boilerplate.
+At Hello Hoku we write a lot of similar IEP sections. This tool generates a **clear, editable first draft** so trainers can spend time on judgment and tailoring, and IEP suficiently. 
 
 ## What it does
 - Reads a **child profile**, **priorities** (area/current/target), and **safety flags**.
